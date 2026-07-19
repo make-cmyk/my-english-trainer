@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Мой Тренажер</title>
+    <style>
+        body { font-family: sans-serif; background: #f0f2f5; padding: 20px; text-align: center; }
+        .card { background: white; padding: 30px; border-radius: 15px; box-shadow: 0 4px 10px rgba(0,0,0,0.1); max-width: 400px; margin: 20px auto; }
+        button { background: #007bff; color: white; border: none; padding: 12px 24px; border-radius: 25px; font-size: 16px; cursor: pointer; }
+        button:hover { background: #0056b3; }
+        .hidden { display: none; }
+        #translation { font-size: 24px; color: #28a745; font-weight: bold; margin-top: 15px; }
+    </style>
+</head>
+<body>
+
+    <h1>🚀 Мой личный тренажер</h1>
+    <p>Учим английский и код одновременно!</p>
+
+    <!-- КАРТОЧКА 1: АНГЛИЙСКИЙ -->
+    <div class="card">
+        <h3>Как переводится слово:</h3>
+        <h2 style="color: #007bff;">Repository</h2>
+        <button onclick="showWord()">Показать перевод</button>
+        <p id="translation" class="hidden">Хранилище (Папка с проектом) 📦</p>
+    </div>
+
+    <!-- КАРТОЧКА 2: ИЗУЧЕНИЕ КОДА -->
+    <div class="card" style="background: #1e1e1e; color: #fff; text-align: left;">
+        <h3 style="color: #4fc1ff;">💡 Шпаргалка по коду:</h3>
+        <p><strong>&lt;h1&gt;</strong> — Создает большой заголовок.</p>
+        <p><strong>&lt;button&gt;</strong> — Создает кнопку на экране.</p>
+        <p><strong>&lt;style&gt;</strong> — Отвечает за цвета и красоту сайта.</p>
+    </div>
+
+    <script>
+        function showWord() {
+            document.getElementById('translation').classList.toggle('hidden');
+        }
+    </script>
+
+</body>
+</html>
